@@ -1,6 +1,6 @@
 {% set name = "gwcs" %}
 {% set version = "1.0.4" %}
-{% set python_min = "3.11" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
@@ -24,9 +24,9 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - astropy-base >=6.0
-    - asdf >=3.3.0
-    - numpy >=1.25
+    - astropy-base >=7.0
+    - asdf >=4.0.0
+    - numpy >=2.0
     - scipy >=1.14.1
     - asdf-wcs-schemas >=0.5.0
     - asdf-astropy >=0.8.0
