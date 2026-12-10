@@ -1,6 +1,6 @@
 {% set name = "gwcs" %}
-{% set version = "1.0.3" %}
-{% set python_min = "3.11" %}
+{% set version = "1.0.4" %}
+{% set python_min = "3.12" %}
 
 package:
   name: {{ name|lower }}
@@ -8,8 +8,8 @@ package:
 
 source:
   fn: {{ name }}-{{ version }}.tar.gz
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: c7cc83b0a2faf4433d94a047065e1686ba0e94b736c6453083a82d5111fc114a
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 48a3fb035a53eb0a33cd99be0fc0aeda89fe81606c57e30c6e6bb4ede74cf4a4
 
 build:
   noarch: python
@@ -24,9 +24,9 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - astropy-base >=6.0
-    - asdf >=3.3.0
-    - numpy >=1.25
+    - astropy-base >=7.0
+    - asdf >=4.0.0
+    - numpy >=2.0
     - scipy >=1.14.1
     - asdf-wcs-schemas >=0.5.0
     - asdf-astropy >=0.8.0
